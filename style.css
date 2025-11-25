@@ -1,0 +1,67 @@
+body {
+    font-family: 'Georgia', serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 90%;
+}
+
+h1 {
+    color: #8B4513; /* A royal brown/gold tone */
+    font-size: 2.2em;
+    margin-bottom: 5px;
+}
+
+.museum-name {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.message-box {
+    background-color: #ffe0e6; /* A soft pink background for the message */
+    border: 3px solid #ff69b4; /* Hot pink border */
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.message-box h2 {
+    color: #ff69b4;
+    font-size: 1.8em;
+    margin-top: 0;
+}
+
+.message-box p {
+    font-size: 1.15em;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.signature {
+    font-weight: bold;
+    margin-top: 20px;
+    font-style: italic;
+    color: #8B4513;
+}
+
+.note {
+    margin-top: 30px;
+    font-size: 0.9em;
+    color: #777;
+}
